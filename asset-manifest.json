@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/WeatherSite/static/css/main.2fd22ed7.css",
+    "main.js": "/WeatherSite/static/js/main.dae310bd.js",
+    "static/js/453.0ccb7fb4.chunk.js": "/WeatherSite/static/js/453.0ccb7fb4.chunk.js",
+    "index.html": "/WeatherSite/index.html",
+    "main.2fd22ed7.css.map": "/WeatherSite/static/css/main.2fd22ed7.css.map",
+    "main.dae310bd.js.map": "/WeatherSite/static/js/main.dae310bd.js.map",
+    "453.0ccb7fb4.chunk.js.map": "/WeatherSite/static/js/453.0ccb7fb4.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2fd22ed7.css",
+    "static/js/main.dae310bd.js"
+  ]
+}
